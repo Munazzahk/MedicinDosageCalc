@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MedicindosageCalc.Test/MedicinDosageCalc.Test.csproj" />
+  <Project Path="MedicinDosageCalc/MedicinDosageCalc.csproj" />
+</Solution>
